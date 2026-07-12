@@ -5,7 +5,7 @@ Play against a friend locally and relive the classic game experience in your bro
 
 ---
 
-## ✨ Features
+##  Features
 - 🟦 Clean and responsive UI
 - 🎲 Two-player mode (Player X vs Player O)
 - 🔄 Automatic turn switching
@@ -14,7 +14,3 @@ Play against a friend locally and relive the classic game experience in your bro
 
 ---
 
-## 📂 Project Structure
-├── index.html   # Main HTML file
-├── style.css    # Styling for the game board and UI
-├── app.js       # Game logic (turns, win conditions, reset)
